@@ -1,10 +1,7 @@
 //* HEADER NAV
 let paginaAtual = window.location.pathname.split("/").pop();
-
-// Seleciona todos os links do menu
 let links = document.querySelectorAll("header nav a");
 
-// Percorre os links
 links.forEach(link => {
     let paginaLink = link.getAttribute("href");
 
@@ -24,7 +21,7 @@ var imgs = [
     'Banner 1.png',
     'Banner 2.png',
     'Banner 3.png'
-    ]
+]
 
 var idx  = 0
 var temp = null
